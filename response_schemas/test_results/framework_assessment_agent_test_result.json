@@ -1,0 +1,105 @@
+{
+  "agent_name": "Framework Assessment Agent",
+  "agent_id": "697b6dc9c03792e039e5da59",
+  "test_message": "Evaluate our security controls against NIST Cybersecurity Framework and ISO27001 standards. We have implemented: network segmentation, intrusion detection systems, incident response procedures, encryption standards, and access control policies. Identify gaps in our framework implementation.",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-01-29T14:29:14.979038",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "framework_assessments": [
+        {
+          "framework": "NIST",
+          "maturity_level": "defined",
+          "control_mapping": [
+            {
+              "control_id": "PR.AC-1",
+              "control_name": "Identity Management, Authentication, and Access Control",
+              "implementation_status": "implemented",
+              "gap_description": ""
+            },
+            {
+              "control_id": "PR.PT-1",
+              "control_name": "Protection of Assets",
+              "implementation_status": "implemented",
+              "gap_description": ""
+            },
+            {
+              "control_id": "IR-1",
+              "control_name": "Incident Response Policy",
+              "implementation_status": "implemented",
+              "gap_description": ""
+            },
+            {
+              "control_id": "DE.CM-7",
+              "control_name": "Monitoring for Unauthorized Access",
+              "implementation_status": "implemented",
+              "gap_description": ""
+            },
+            {
+              "control_id": "PR.DS-1",
+              "control_name": "Data Security",
+              "implementation_status": "partial",
+              "gap_description": "Full data classification and labeling processes not implemented."
+            }
+          ],
+          "recommendations": [
+            "Implement comprehensive data classification and labeling procedures.",
+            "Conduct regular security awareness training sessions."
+          ]
+        },
+        {
+          "framework": "ISO27001",
+          "maturity_level": "defined",
+          "control_mapping": [
+            {
+              "control_id": "A.9.1",
+              "control_name": "Access Control Policy",
+              "implementation_status": "implemented",
+              "gap_description": ""
+            },
+            {
+              "control_id": "A.12.4",
+              "control_name": "Logging and Monitoring",
+              "implementation_status": "implemented",
+              "gap_description": ""
+            },
+            {
+              "control_id": "A.13.2",
+              "control_name": "Information Security Incident Management",
+              "implementation_status": "implemented",
+              "gap_description": ""
+            },
+            {
+              "control_id": "A.14.2",
+              "control_name": "Security in Development and Support Processes",
+              "implementation_status": "not_implemented",
+              "gap_description": "No secured development policies and practices in place."
+            }
+          ],
+          "recommendations": [
+            "Establish secured development policies and practices.",
+            "Improve incident response communication strategies with stakeholders."
+          ]
+        }
+      ],
+      "overall_maturity_score": 0.65,
+      "critical_gaps": [
+        "Lack of full data classification and labeling processes.",
+        "No secured development policies and practices in place."
+      ],
+      "prioritized_actions": [
+        "Implement comprehensive data classification and labeling procedures.",
+        "Establish secured development policies and practices."
+      ],
+      "summary": "The assessment shows defined maturity levels in implemented controls; however, critical gaps in data management and development policies need immediate attention."
+    },
+    "metadata": {
+      "agent_name": "Framework Assessment Agent",
+      "timestamp": "2023-10-06T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"framework_assessments\": [\n      {\n        \"framework\": \"NIST\",\n        \"maturity_level\": \"defined\",\n        \"control_mapping\": [\n          {\n            \"control_id\": \"PR.AC-1\",\n            \"control_name\": \"Identity Management, Authentication, and Access Control\",\n            \"implementation_status\": \"implemented\",\n            \"gap_description\": \"\"\n          },\n          {\n            \"control_id\": \"PR.PT-1\",\n            \"control_name\": \"Protection of Assets\",\n            \"implementation_status\": \"implemented\",\n            \"gap_description\": \"\"\n          },\n          {\n            \"control_id\": \"IR-1\",\n            \"control_name\": \"Incident Response Policy\",\n            \"implementation_status\": \"implemented\",\n            \"gap_description\": \"\"\n          },\n          {\n            \"control_id\": \"DE.CM-7\",\n            \"control_name\": \"Monitoring for Unauthorized Access\",\n            \"implementation_status\": \"implemented\",\n            \"gap_description\": \"\"\n          },\n          {\n            \"control_id\": \"PR.DS-1\",\n            \"control_name\": \"Data Security\",\n            \"implementation_status\": \"partial\",\n            \"gap_description\": \"Full data classification and labeling processes not implemented.\"\n          }\n        ],\n        \"recommendations\": [\n          \"Implement comprehensive data classification and labeling procedures.\",\n          \"Conduct regular security awareness training sessions.\"\n        ]\n      },\n      {\n        \"framework\": \"ISO27001\",\n        \"maturity_level\": \"defined\",\n        \"control_mapping\": [\n          {\n            \"control_id\": \"A.9.1\",\n            \"control_name\": \"Access Control Policy\",\n            \"implementation_status\": \"implemented\",\n            \"gap_description\": \"\"\n          },\n          {\n            \"control_id\": \"A.12.4\",\n            \"control_name\": \"Logging and Monitoring\",\n            \"implementation_status\": \"implemented\",\n            \"gap_description\": \"\"\n          },\n          {\n            \"control_id\": \"A.13.2\",\n            \"control_name\": \"Information Security Incident Management\",\n            \"implementation_status\": \"implemented\",\n            \"gap_description\": \"\"\n          },\n          {\n            \"control_id\": \"A.14.2\",\n            \"control_name\": \"Security in Development and Support Processes\",\n            \"implementation_status\": \"not_implemented\",\n            \"gap_description\": \"No secured development policies and practices in place.\"\n          }\n        ],\n        \"recommendations\": [\n          \"Establish secured development policies and practices.\",\n          \"Improve incident response communication strategies with stakeholders.\"\n        ]\n      }\n    ],\n    \"overall_maturity_score\": 0.65,\n    \"critical_gaps\": [\n      \"Lack of full data classification and labeling processes.\",\n      \"No secured development policies and practices in place.\"\n    ],\n    \"prioritized_actions\": [\n      \"Implement comprehensive data classification and labeling procedures.\",\n      \"Establish secured development policies and practices.\"\n    ],\n    \"summary\": \"The assessment shows defined maturity levels in implemented controls; however, critical gaps in data management and development policies need immediate attention.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Framework Assessment Agent\",\n    \"timestamp\": \"2023-10-06T12:00:00Z\"\n  }\n}"
+}

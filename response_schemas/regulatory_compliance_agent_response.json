@@ -1,0 +1,200 @@
+{
+  "agent_name": "Regulatory Compliance Agent",
+  "agent_id": "697b6d9523e56dc88c201e54",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes security evidence against industry regulations like HIPAA, SOC2, GDPR, and identifies compliance gaps",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "regulation_analysis": [
+        {
+          "regulation": "string",
+          "compliance_status": "string",
+          "gaps_identified": [
+            "string"
+          ],
+          "recommendations": [
+            "string"
+          ],
+          "citations": [
+            "string"
+          ]
+        }
+      ],
+      "overall_compliance_score": "number",
+      "critical_findings": [
+        "string"
+      ],
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "regulation_analysis": [
+        {
+          "regulation": "SOC2",
+          "compliance_status": "partial",
+          "gaps_identified": [
+            "Sample data does not specify access controls",
+            "No evidence of data integrity or monitoring"
+          ],
+          "recommendations": [
+            "Implement role-based access control",
+            "Establish monitoring for data integrity"
+          ],
+          "citations": [
+            "SOC2 CC6.1",
+            "SOC2 CC7.2"
+          ]
+        },
+        {
+          "regulation": "HIPAA",
+          "compliance_status": "partial",
+          "gaps_identified": [
+            "Missing protected health information (PHI) handling procedures",
+            "No detail on audit logging"
+          ],
+          "recommendations": [
+            "Develop PHI handling policies",
+            "Implement audit logging for PHI access"
+          ],
+          "citations": [
+            "HIPAA \u00a7164.308(a)(1)",
+            "HIPAA \u00a7164.312(b)"
+          ]
+        },
+        {
+          "regulation": "GDPR",
+          "compliance_status": "partial",
+          "gaps_identified": [
+            "Unspecified data subject rights process",
+            "Lack of data minimization evidence"
+          ],
+          "recommendations": [
+            "Document data subject rights handling procedures",
+            "Assess and document data minimization practices"
+          ],
+          "citations": [
+            "GDPR Article 15",
+            "GDPR Article 5(1)(c)"
+          ]
+        },
+        {
+          "regulation": "PCI-DSS",
+          "compliance_status": "non-compliant",
+          "gaps_identified": [
+            "No evidence of cardholder data handling",
+            "Absence of required encryption for sensitive data"
+          ],
+          "recommendations": [
+            "Develop cardholder data storage and access procedures",
+            "Implement strong encryption for stored cardholder data"
+          ],
+          "citations": [
+            "PCI-DSS Req. 3.4",
+            "PCI-DSS Req. 7.1"
+          ]
+        }
+      ],
+      "overall_compliance_score": 0.5,
+      "critical_findings": [
+        "No evidence of sensitive data handling practices",
+        "Lack of access control and monitoring implementations"
+      ],
+      "summary": "The submitted sample data demonstrates partial compliance for SOC2, HIPAA, and GDPR, with key processes and evidence missing for full compliance. PCI-DSS compliance is not demonstrated due to the absence of cardholder data handling and required controls. Significant actions are required across all regulation domains to achieve adequate compliance."
+    },
+    "metadata": {
+      "agent_name": "Regulatory Compliance Agent",
+      "timestamp": "2024-06-11T16:21:40Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-29T14:30:33.526541",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "regulation_analysis": [
+        {
+          "regulation": "SOC2",
+          "compliance_status": "partial",
+          "gaps_identified": [
+            "Sample data does not specify access controls",
+            "No evidence of data integrity or monitoring"
+          ],
+          "recommendations": [
+            "Implement role-based access control",
+            "Establish monitoring for data integrity"
+          ],
+          "citations": [
+            "SOC2 CC6.1",
+            "SOC2 CC7.2"
+          ]
+        },
+        {
+          "regulation": "HIPAA",
+          "compliance_status": "partial",
+          "gaps_identified": [
+            "Missing protected health information (PHI) handling procedures",
+            "No detail on audit logging"
+          ],
+          "recommendations": [
+            "Develop PHI handling policies",
+            "Implement audit logging for PHI access"
+          ],
+          "citations": [
+            "HIPAA \u00a7164.308(a)(1)",
+            "HIPAA \u00a7164.312(b)"
+          ]
+        },
+        {
+          "regulation": "GDPR",
+          "compliance_status": "partial",
+          "gaps_identified": [
+            "Unspecified data subject rights process",
+            "Lack of data minimization evidence"
+          ],
+          "recommendations": [
+            "Document data subject rights handling procedures",
+            "Assess and document data minimization practices"
+          ],
+          "citations": [
+            "GDPR Article 15",
+            "GDPR Article 5(1)(c)"
+          ]
+        },
+        {
+          "regulation": "PCI-DSS",
+          "compliance_status": "non-compliant",
+          "gaps_identified": [
+            "No evidence of cardholder data handling",
+            "Absence of required encryption for sensitive data"
+          ],
+          "recommendations": [
+            "Develop cardholder data storage and access procedures",
+            "Implement strong encryption for stored cardholder data"
+          ],
+          "citations": [
+            "PCI-DSS Req. 3.4",
+            "PCI-DSS Req. 7.1"
+          ]
+        }
+      ],
+      "overall_compliance_score": 0.5,
+      "critical_findings": [
+        "No evidence of sensitive data handling practices",
+        "Lack of access control and monitoring implementations"
+      ],
+      "summary": "The submitted sample data demonstrates partial compliance for SOC2, HIPAA, and GDPR, with key processes and evidence missing for full compliance. PCI-DSS compliance is not demonstrated due to the absence of cardholder data handling and required controls. Significant actions are required across all regulation domains to achieve adequate compliance."
+    },
+    "metadata": {
+      "agent_name": "Regulatory Compliance Agent",
+      "timestamp": "2024-06-11T16:21:40Z"
+    }
+  }
+}

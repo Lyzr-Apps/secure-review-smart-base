@@ -1,0 +1,85 @@
+{
+  "agent_name": "Policy Alignment Agent",
+  "agent_id": "697b6dad814f1038c0988f8e",
+  "test_message": "Assess our current security practices against our internal policies. Our internal policy requires: quarterly security awareness training, password complexity of 12+ characters with special characters, vulnerability patching within 30 days for high-severity issues, and data retention of 7 years. Current state: training done bi-annually, passwords are 10+ characters, patches applied within 45 days.",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-01-29T14:28:59.768502",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "policy_reviews": [
+        {
+          "policy_name": "Security Awareness Training",
+          "alignment_status": "deviation",
+          "deviations_found": [
+            "Security awareness training is conducted bi-annually instead of the required quarterly frequency."
+          ],
+          "recommendations": [
+            "Increase frequency of security awareness training sessions to quarterly in accordance with policy requirements."
+          ],
+          "policy_citations": [
+            "Section: Security Awareness Training Requirements"
+          ]
+        },
+        {
+          "policy_name": "Password Complexity Policy",
+          "alignment_status": "deviation",
+          "deviations_found": [
+            "Current password policy requires only 10+ characters, while internal policy stipulates 12+ characters with special characters."
+          ],
+          "recommendations": [
+            "Update password requirements to enforce a minimum of 12 characters and mandate inclusion of special characters."
+          ],
+          "policy_citations": [
+            "Section: Password Requirements and Complexity Standards"
+          ]
+        },
+        {
+          "policy_name": "Vulnerability Management Policy",
+          "alignment_status": "deviation",
+          "deviations_found": [
+            "High-severity vulnerability patches are applied within 45 days instead of the policy-mandated 30 days."
+          ],
+          "recommendations": [
+            "Implement procedures to ensure all high-severity vulnerabilities are remediated within 30 days as required by policy."
+          ],
+          "policy_citations": [
+            "Section: Vulnerability Management and Remediation Timelines"
+          ]
+        },
+        {
+          "policy_name": "Data Retention Policy",
+          "alignment_status": "aligned",
+          "deviations_found": [],
+          "recommendations": [],
+          "policy_citations": [
+            "Section: Data Retention Requirements"
+          ]
+        }
+      ],
+      "coverage_assessment": {
+        "coverage_score": 0.75,
+        "covered_areas": [
+          "Data retention policy is fully aligned and implemented as per requirements."
+        ],
+        "gaps": [
+          "Security awareness training frequency is below required standard.",
+          "Password complexity requirements are not met (length and special characters).",
+          "Vulnerability patching timeframe exceeds policy threshold."
+        ]
+      },
+      "critical_deviations": [
+        "Failure to meet password complexity standards increases risk of credential compromise.",
+        "Delayed remediation of high-severity vulnerabilities may lead to security breaches."
+      ],
+      "summary": "The assessment identified three significant deviations from internal security policies: insufficient frequency of security awareness training, inadequate password complexity requirements, and delayed high-severity vulnerability patching. Data retention requirements are fully met. It is recommended to promptly update operational practices to close these compliance gaps and align with policy standards."
+    },
+    "metadata": {
+      "agent_name": "Policy Alignment Agent",
+      "timestamp": "2024-06-18T20:56:55Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"policy_reviews\": [\n      {\n        \"policy_name\": \"Security Awareness Training\",\n        \"alignment_status\": \"deviation\",\n        \"deviations_found\": [\"Security awareness training is conducted bi-annually instead of the required quarterly frequency.\"],\n        \"recommendations\": [\"Increase frequency of security awareness training sessions to quarterly in accordance with policy requirements.\"],\n        \"policy_citations\": [\"Section: Security Awareness Training Requirements\"]\n      },\n      {\n        \"policy_name\": \"Password Complexity Policy\",\n        \"alignment_status\": \"deviation\",\n        \"deviations_found\": [\"Current password policy requires only 10+ characters, while internal policy stipulates 12+ characters with special characters.\"],\n        \"recommendations\": [\"Update password requirements to enforce a minimum of 12 characters and mandate inclusion of special characters.\"],\n        \"policy_citations\": [\"Section: Password Requirements and Complexity Standards\"]\n      },\n      {\n        \"policy_name\": \"Vulnerability Management Policy\",\n        \"alignment_status\": \"deviation\",\n        \"deviations_found\": [\"High-severity vulnerability patches are applied within 45 days instead of the policy-mandated 30 days.\"],\n        \"recommendations\": [\"Implement procedures to ensure all high-severity vulnerabilities are remediated within 30 days as required by policy.\"],\n        \"policy_citations\": [\"Section: Vulnerability Management and Remediation Timelines\"]\n      },\n      {\n        \"policy_name\": \"Data Retention Policy\",\n        \"alignment_status\": \"aligned\",\n        \"deviations_found\": [],\n        \"recommendations\": [],\n        \"policy_citations\": [\"Section: Data Retention Requirements\"]\n      }\n    ],\n    \"coverage_assessment\": {\n      \"coverage_score\": 0.75,\n      \"covered_areas\": [\n        \"Data retention policy is fully aligned and implemented as per requirements.\"\n      ],\n      \"gaps\": [\n        \"Security awareness training frequency is below required standard.\",\n        \"Password complexity requirements are not met (length and special characters).\",\n        \"Vulnerability patching timeframe exceeds policy threshold.\"\n      ]\n    },\n    \"critical_deviations\": [\n      \"Failure to meet password complexity standards increases risk of credential compromise.\",\n      \"Delayed remediation of high-severity vulnerabilities may lead to security breaches.\"\n    ],\n    \"summary\": \"The assessment identified three significant deviations from internal security policies: insufficient frequency of security awareness training, inadequate password complexity requirements, and delayed high-severity vulnerability patching. Data retention requirements are fully met. It is recommended to promptly update operational practices to close these compliance gaps and align with policy standards.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Policy Alignment Agent\",\n    \"timestamp\": \"2024-06-18T20:56:55Z\"\n  }\n}"
+}

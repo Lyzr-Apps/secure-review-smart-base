@@ -1,0 +1,57 @@
+{
+  "agent_name": "Framework Assessment Agent",
+  "agent_id": "697b6dc9c03792e039e5da59",
+  "agent_purpose": "analyzer",
+  "description": "Evaluates security controls against frameworks like NIST Cybersecurity Framework and ISO27001",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "framework_assessments": [
+        "any"
+      ],
+      "overall_maturity_score": "number",
+      "critical_gaps": [
+        "any"
+      ],
+      "prioritized_actions": [
+        "any"
+      ],
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "framework_assessments": [],
+      "overall_maturity_score": 0.0,
+      "critical_gaps": [],
+      "prioritized_actions": [],
+      "summary": "No sample data provided for analysis."
+    },
+    "metadata": {
+      "agent_name": "Framework Assessment Agent",
+      "timestamp": "2023-10-04T10:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-29T14:30:41.340420",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "framework_assessments": [],
+      "overall_maturity_score": 0.0,
+      "critical_gaps": [],
+      "prioritized_actions": [],
+      "summary": "No sample data provided for analysis."
+    },
+    "metadata": {
+      "agent_name": "Framework Assessment Agent",
+      "timestamp": "2023-10-04T10:00:00Z"
+    }
+  }
+}

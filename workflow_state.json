@@ -1,0 +1,63 @@
+{
+  "workflow_created": true,
+  "agents": {
+    "Compliance Review Coordinator": {
+      "agent_id": "697b6de8814f1038c0988f9e",
+      "type": "manager",
+      "status": "created",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "has_knowledge_base": false,
+      "managed_agents": [
+        "697b6d9523e56dc88c201e54",
+        "697b6dad814f1038c0988f8e",
+        "697b6dc9c03792e039e5da59"
+      ]
+    },
+    "Regulatory Compliance Agent": {
+      "agent_id": "697b6d9523e56dc88c201e54",
+      "type": "sub-agent",
+      "status": "created",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "has_knowledge_base": true,
+      "rag_id": "697b6d8547177de38546ce27",
+      "rag_name": "compliancestandardsknowledgebasemabu"
+    },
+    "Policy Alignment Agent": {
+      "agent_id": "697b6dad814f1038c0988f8e",
+      "type": "sub-agent",
+      "status": "created",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "has_knowledge_base": true,
+      "rag_id": "697b6d8647177de38546ce28",
+      "rag_name": "userpoliciesknowledgebasexpja"
+    },
+    "Framework Assessment Agent": {
+      "agent_id": "697b6dc9c03792e039e5da59",
+      "type": "sub-agent",
+      "status": "created",
+      "model": "sonar-pro",
+      "provider": "Perplexity",
+      "has_knowledge_base": false
+    }
+  },
+  "knowledge_bases": {
+    "Compliance Standards Knowledge Base": {
+      "rag_id": "697b6d8547177de38546ce27",
+      "collection_name": "compliancestandardsknowledgebasemabu",
+      "description": "Repository of industry regulations including SOC2, HIPAA, GDPR, and PCI-DSS standards",
+      "linked_agents": ["Regulatory Compliance Agent"]
+    },
+    "User Policies Knowledge Base": {
+      "rag_id": "697b6d8647177de38546ce28",
+      "collection_name": "userpoliciesknowledgebasexpja",
+      "description": "Repository of uploaded internal security policies",
+      "linked_agents": ["Policy Alignment Agent"]
+    }
+  },
+  "total_agents": 4,
+  "total_knowledge_bases": 2,
+  "created_at": "2026-01-29T00:00:00Z"
+}

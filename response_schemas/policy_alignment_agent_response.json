@@ -1,0 +1,76 @@
+{
+  "agent_name": "Policy Alignment Agent",
+  "agent_id": "697b6dad814f1038c0988f8e",
+  "agent_purpose": "analyzer",
+  "description": "Reviews current security practices against internal company policies and identifies deviations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "policy_reviews": [
+        "any"
+      ],
+      "coverage_assessment": {
+        "coverage_score": "number",
+        "covered_areas": [
+          "any"
+        ],
+        "gaps": [
+          "string"
+        ]
+      },
+      "critical_deviations": [
+        "string"
+      ],
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "policy_reviews": [],
+      "coverage_assessment": {
+        "coverage_score": 0.0,
+        "covered_areas": [],
+        "gaps": [
+          "No policy data provided for analysis"
+        ]
+      },
+      "critical_deviations": [
+        "No policies present to align against sample data"
+      ],
+      "summary": "Unable to perform policy alignment analysis as no sample data or policy information was provided for review."
+    },
+    "metadata": {
+      "agent_name": "Policy Alignment Agent",
+      "timestamp": "2024-06-13T08:09:33Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-29T14:30:36.083305",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "policy_reviews": [],
+      "coverage_assessment": {
+        "coverage_score": 0.0,
+        "covered_areas": [],
+        "gaps": [
+          "No policy data provided for analysis"
+        ]
+      },
+      "critical_deviations": [
+        "No policies present to align against sample data"
+      ],
+      "summary": "Unable to perform policy alignment analysis as no sample data or policy information was provided for review."
+    },
+    "metadata": {
+      "agent_name": "Policy Alignment Agent",
+      "timestamp": "2024-06-13T08:09:33Z"
+    }
+  }
+}

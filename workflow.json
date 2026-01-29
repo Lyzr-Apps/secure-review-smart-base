@@ -1,0 +1,140 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Assessment Dashboard Input",
+      "nodeCategory": "input",
+      "position": { "x": 400, "y": 50 },
+      "data": {
+        "label": "Assessment Dashboard Input",
+        "description": "User submits compliance review request with evidence"
+      }
+    },
+    {
+      "id": "compliance_manager",
+      "type": "Agent",
+      "label": "Compliance Review Coordinator",
+      "nodeCategory": "agent",
+      "position": { "x": 400, "y": 200 },
+      "data": {
+        "label": "Compliance Review Coordinator",
+        "agentId": "697b6de8814f1038c0988f9e",
+        "agentType": "manager",
+        "model": "gpt-4.1",
+        "provider": "OpenAI",
+        "description": "Orchestrates compliance review workflow and delegates to specialized agents"
+      }
+    },
+    {
+      "id": "regulatory_agent",
+      "type": "Agent",
+      "label": "Regulatory Compliance Agent",
+      "nodeCategory": "agent",
+      "position": { "x": 100, "y": 400 },
+      "data": {
+        "label": "Regulatory Compliance Agent",
+        "agentId": "697b6d9523e56dc88c201e54",
+        "agentType": "sub-agent",
+        "model": "gpt-4.1",
+        "provider": "OpenAI",
+        "hasKnowledgeBase": true,
+        "ragId": "697b6d8547177de38546ce27",
+        "description": "Analyzes evidence against industry regulations (SOC2, HIPAA, GDPR, PCI-DSS)"
+      }
+    },
+    {
+      "id": "policy_agent",
+      "type": "Agent",
+      "label": "Policy Alignment Agent",
+      "nodeCategory": "agent",
+      "position": { "x": 400, "y": 400 },
+      "data": {
+        "label": "Policy Alignment Agent",
+        "agentId": "697b6dad814f1038c0988f8e",
+        "agentType": "sub-agent",
+        "model": "gpt-4.1",
+        "provider": "OpenAI",
+        "hasKnowledgeBase": true,
+        "ragId": "697b6d8647177de38546ce28",
+        "description": "Reviews practices against internal security policies"
+      }
+    },
+    {
+      "id": "framework_agent",
+      "type": "Agent",
+      "label": "Framework Assessment Agent",
+      "nodeCategory": "agent",
+      "position": { "x": 700, "y": 400 },
+      "data": {
+        "label": "Framework Assessment Agent",
+        "agentId": "697b6dc9c03792e039e5da59",
+        "agentType": "sub-agent",
+        "model": "sonar-pro",
+        "provider": "Perplexity",
+        "description": "Evaluates controls against framework standards (NIST, ISO27001, CIS)"
+      }
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Unified Compliance Report",
+      "nodeCategory": "end",
+      "position": { "x": 400, "y": 600 },
+      "data": {
+        "label": "Unified Compliance Report",
+        "description": "Aggregated findings with risk scores and recommendations"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "input_node",
+      "target": "compliance_manager",
+      "type": "default"
+    },
+    {
+      "id": "e2",
+      "source": "compliance_manager",
+      "target": "regulatory_agent",
+      "type": "default",
+      "label": "Delegate"
+    },
+    {
+      "id": "e3",
+      "source": "compliance_manager",
+      "target": "policy_agent",
+      "type": "default",
+      "label": "Delegate"
+    },
+    {
+      "id": "e4",
+      "source": "compliance_manager",
+      "target": "framework_agent",
+      "type": "default",
+      "label": "Delegate"
+    },
+    {
+      "id": "e5",
+      "source": "regulatory_agent",
+      "target": "output_node",
+      "type": "default",
+      "label": "Results"
+    },
+    {
+      "id": "e6",
+      "source": "policy_agent",
+      "target": "output_node",
+      "type": "default",
+      "label": "Results"
+    },
+    {
+      "id": "e7",
+      "source": "framework_agent",
+      "target": "output_node",
+      "type": "default",
+      "label": "Results"
+    }
+  ]
+}
